@@ -6,5 +6,6 @@
 # Libraries
 * [Rapanui](https://github.com/ymobe/rapanui)
 * [Hanappe](https://github.com/makotok/Hanappe)
+* [MOAI GUI](https://github.com/derickd/moaigui)
 * [Shilke2D](https://github.com/Shrike78/Shilke2D)
 * [Spine MOAI](https://github.com/tangerinagames/spine-moai)
