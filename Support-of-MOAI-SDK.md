@@ -9,3 +9,6 @@
 * [MOAI GUI](https://github.com/derickd/moaigui)
 * [Shilke2D](https://github.com/Shrike78/Shilke2D)
 * [Spine MOAI](https://github.com/tangerinagames/spine-moai)
+
+# Tools
+* [moaicli](http://halfnelson.github.io/moaicli/)
