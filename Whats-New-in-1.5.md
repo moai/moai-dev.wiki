@@ -46,3 +46,17 @@ The gc changes and massive merge from zipline broke a lot of the build files (io
 ### What didn't make it
 * Blackberry support is untested with all the changes
 * NaCL support is untested with all the fixes. Maybe this should be ported to PNacl or just use the HTML/JS host if possible
+
+### Breaking changes
+* [C++] The AKU Module interface is different and as a result any custom host will need to be updated to link against aku-modules.cpp and remove calls to modules from the host.
+* setInterface() set a metatable for the membertable, not an index as previous. So when using set interface a small shim might be needed: 
+```lua
+        function setInterfaceLikeOldWay = function(self, newInterface)
+          local interface = { }
+          setmetatable(interface,interface)
+          interface.__index = newInterface
+          self:setInterface(interface)
+        end
+```
+This means that the flower library will not work without a small mod like above to the class implementation.
+* [C++] MOAILuaRef is now split into MOAILuaStrongRef and MOAILuaWeakRef. So calls to MOAILuaRef->getStrongRef etc need to be replaced with a MOAILuaStrongRef member and a getRef call
