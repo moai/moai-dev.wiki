@@ -14,11 +14,28 @@ The gc changes and massive merge from zipline broke a lot of the build files (io
 * Luajit support was added to all platforms (via cmake scripts)
 * create-project-* scripts were created that allows you to generate vs2008->vs2013 and xcode project files.
 * Changes to a project can be recorded once in the relevant cmake script and all platforms should work instead of maintaining 6+ build configs
-* Plugin support was added for installing modules which are outside the moai sdk (other repos)
-* Custom host support was added for compiling a host outside of the moai sdk repo
+* Plugin support was added for installing modules which are outside the moai sdk (other repos) [More](https://github.com/moai/moai-dev/wiki/Using-External-Plugins)
+* Custom host support was added for compiling a host outside of the moai sdk repo. [More](https://github.com/moai/moai-dev/wiki/Using-External-Hosts)
+* Support for compiling with Ming-w64 for a completely open source experience on windows (no more vcruntime to distribute)
 
 ### Additional Features
 * Vector Pathfinding (MOAIVecPathGraph)
 * Box2D Closest Raycast Exposure
+* Twitter support in android
+* MOAIShader was enhanced with the 4x4 matrix and given access to UNIFORM_WORLD_VIEW
+* A faster and smoother android host with working keyboard support.
+* MOAISafariIOS is now MOAIBrowserIOS and MOAIBrowserAndroid added
+* Visibility can now be inherited!
+* Google Play Services
+
+
+### Fixes
+* Android logging support repaired
+* VFS works correctly on all platforms
+* A heap of lua stack overflows
+* Fixes to JSON parser and encoder
+* Textbox string bounds calculations fixed
+* PVR support working now
+
 
 ... todo add more ...
