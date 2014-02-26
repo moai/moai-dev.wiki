@@ -27,7 +27,12 @@ The gc changes and massive merge from zipline broke a lot of the build files (io
 * MOAISafariIOS is now MOAIBrowserIOS and MOAIBrowserAndroid added
 * Visibility can now be inherited!
 * Google Play Services
-
+* Updated Tapjoy and Vungle
+* MOAISim showCursor and hideCursor support
+* Documentation improvements
+* Chartboost for IOS and android
+* You can now EnqueueJoystickEvent from the host.
+* New HTML/JS host based on emscripten
 
 ### Fixes
 * Android logging support repaired
@@ -38,4 +43,6 @@ The gc changes and massive merge from zipline broke a lot of the build files (io
 * PVR support working now
 
 
-... todo add more ...
+### What didn't make it
+* Blackberry support is untested with all the changes
+* NaCL support is untested with all the fixes. Maybe this should be ported to PNacl or just use the HTML/JS host if possible
