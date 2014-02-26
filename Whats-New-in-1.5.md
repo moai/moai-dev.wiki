@@ -17,4 +17,7 @@ The gc changes and massive merge from zipline broke a lot of the build files (io
 * Plugin support was added for installing modules which are outside the moai sdk (other repos)
 * Custom host support was added for compiling a host outside of the moai sdk repo
 
+### Miscellaneous Features
+* Box2D Closest Raycast Exposure
+
 ... todo add more ...
