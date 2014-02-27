@@ -10,5 +10,7 @@ Now we just need to edit our cmake command line (in whichever script you use, eg
 ```
  -DCUSTOM_HOST=<projectdir>/stirfire-sdl/cmake
 ```
+When editing build-win.bat you also have to update the mingw32 arguments by changing the moai target to sledge
+
 
 When you build, it will now produce the host in the host-custom folder. In this case sledge.exe.
