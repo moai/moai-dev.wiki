@@ -1,3 +1,5 @@
+Ensure you have cygwin installed with "cpio" module
+
 From cygwin:
 ```
 export ANDROID_NDK=c:/Users/David/AppData/Local/moaicli/deps/android-ndk/android-ndk-r8e
