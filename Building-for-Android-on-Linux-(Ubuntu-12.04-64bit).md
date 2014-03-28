@@ -23,7 +23,7 @@ Set them as _persistent_ environment variables as described here:
 https://help.ubuntu.com/community/EnvironmentVariables#Persistent_environment_variables
 
 ##### Install the required Android platforms
-Install your  Android target platforms using the Android sdk manager.
+Install your  Android target platforms using the Android sdk manager.  
 I think that Android-10 is always required, but I could be wrong.
 
 ##### Build the Android host
