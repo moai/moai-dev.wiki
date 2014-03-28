@@ -18,8 +18,8 @@ I assume that you already have the MOAI SDK and a working Linux-host.
 ##### Export the the _environment variables_ for 
 * MOAI_BIN ("bin" directory of the Moai SDK for your platform, e.g.: export MOAI_BIN=/home/user/moai-dev/release/linux/host-sdl/x64/bin)
 * MOAI_CONFIG (directions to a Moai config, e.g.: export MOAI_BIN=/home/user/moai-dev/samples/config/)
-* ANDROID_NDK (directions to the build folder of your android ndk, e.g.: export ANDROID_NDK=/home/user/android-ndk-r9d/)
-Set them as _persistent_ environment variables as described here: 
+* ANDROID_NDK (directions to the build folder of your android ndk, e.g.: export ANDROID_NDK=/home/user/android-ndk-r9d/)  
+Set them as _persistent_ environment variables as described here:  
 https://help.ubuntu.com/community/EnvironmentVariables#Persistent_environment_variables
 
 ##### Install the required Android platforms
