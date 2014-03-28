@@ -12,7 +12,7 @@ I assume that you already have the MOAI SDK and a working Linux-host.
 * lib32z1 
 * lib32ncurses5 
 * lib32bz2-1.0
-* libstdc++6:i386 (for adb to work)
+* libstdc++6:i386 (for adb to work)  
 (I am not sure if all 4 of those are required, but without them, android build failed for me)
 
 ##### Export the the _environment variables_ for 
