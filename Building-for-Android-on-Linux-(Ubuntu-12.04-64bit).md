@@ -1,8 +1,8 @@
-
 **CAVEAT**  
 This guide is written from the perspective of a first-time Linux user to describe the steps I took to publish to Android from Linux and help other Moai users by describing problems I encountered. If any of the information I give here is wrong or misleading, please feel free to correct, clarify or add missing information.
 
 ## SETUP
+I assume that you already have the MOAI SDK and a working Linux-host.
 ##### Follow the setup instructions on the moai-dev github and install:
 * Android NDK
 * Android ADT Tools
