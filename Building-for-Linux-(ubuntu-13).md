@@ -25,4 +25,4 @@ NB. ensure that gcc-multilib is installed if you are on a 64bit linux and you ar
 
 **Note: this maybe required also**
 
-sudo apt-get install libxxf86vm-dev 
+`sudo apt-get install libxxf86vm-dev `
