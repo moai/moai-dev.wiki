@@ -24,4 +24,5 @@ you can test by
 NB. ensure that gcc-multilib is installed if you are on a 64bit linux and you are compiling for android
 
 **Note: this maybe required also**
+
 sudo apt-get install libxxf86vm-dev 
