@@ -10,7 +10,7 @@ $cd moai-sdk
 $git checkout cmake-development-stable
 ```
 
-**Dependencies **
+**Dependencies**
 
 ```
 $sudo apt-get install git-core cmake build-essential
