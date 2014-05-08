@@ -1,6 +1,8 @@
 ```
-$mkdir moai
+
 **Getting Moai**
+
+$mkdir moai
 
 $cd moai
 $git clone https://github.com/moaiforge/moai-sdk.git
