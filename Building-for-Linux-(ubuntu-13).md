@@ -22,12 +22,12 @@ sudo apt-get install libxxf86vm-dev
 $bin/build-linux_x64
 ```
 
-*Cross fingers :)* The Build should end up in: 
+**Cross fingers :)** The Build should end up in: 
 ```
 cmake/build/host-glut/moai
 ```
 
-You can test by:
+**You can test by:**
 ```
 ./cmake/build/host-glut/moai -s 'print("hello world")'
 ```
