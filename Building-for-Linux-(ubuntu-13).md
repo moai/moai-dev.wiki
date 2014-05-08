@@ -1,7 +1,7 @@
-```
+
 
 **Getting Moai**
-
+`
 $mkdir moai
 
 $cd moai
@@ -9,15 +9,17 @@ $git clone https://github.com/moaiforge/moai-sdk.git
 
 $cd moai-sdk
 $git checkout cmake-development-stable
+`
 
 **Dependencies **
 
+`
 $sudo apt-get install git-core cmake build-essential
 
 $sudo apt-get install freeglut3-dev libglew-dev libglu1-mesa-dev libxmu-dev libxi-dev libsdl-dev
 
 $bin/build-linux_x64
-```
+`
 
 *cross fingers* :)
 build should end up in cmake/build/host-glut/moai
