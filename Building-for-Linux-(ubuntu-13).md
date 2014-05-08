@@ -1,5 +1,4 @@
 
-
 **Getting Moai**
 `
 $mkdir moai
@@ -8,8 +7,7 @@ $cd moai
 $git clone https://github.com/moaiforge/moai-sdk.git
 
 $cd moai-sdk
-$git checkout cmake-development-stable
-`
+$git checkout cmake-development-stable`
 
 **Dependencies **
 
