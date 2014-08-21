@@ -19,3 +19,5 @@ then from moai-dev folder
 ```
 ./bin/build-android.sh --windows
 ```
+
+NB A contributor has a tool called moaicli http://halfnelson.github.io/moaicli/ which can do all this for you (including checking out this sdk)
