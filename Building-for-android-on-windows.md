@@ -1,6 +1,15 @@
 Ensure you have cygwin installed with "cpio" module
 
-From cygwin:
+Ensure you have CMake 2.8.11+ installed (use the windows binary!)
+
+Download and install the android SDK and platform tools
+Download and extract the android NDK (r8e is the latest supported version)
+
+For luajit you will also need mingw installed (the windows version not the cygwin one!) http://tdm-gcc.tdragon.net/download get the TDM64 edition (don't worry it has 32bit support built in too!) and add it to your path
+
+you can edit the bin/build-android.sh file to disable the modules you don't want
+
+Then From cygwin:
 ```
 export ANDROID_NDK=c:/Users/David/AppData/Local/moaicli/deps/android-ndk/android-ndk-r8e
 ```
