@@ -7,7 +7,6 @@ The CI server should be invoked based on pushes to different git branches. The b
 * staging - This is the pre-release branch. In addition to running everything that master does it also runs tests, generates documentation and builds the binary SDK.
 * publish - Pushing to this branch starts the full release process, which does everything staging does but, if everything succeeds, also publishes the binary SDK and online documentation, merges to the stable and hotfix branches and creates a tag in each indicating the major/minor release.
 * stable - This is just a branch to hold a 'clean' history of releases. Doesn't trigger any CI.
-* master - Mirrors stable. Doesn't trigger any CI. Only exists because it's the default branch for github pull requests.
 
 ### Development Process
 
