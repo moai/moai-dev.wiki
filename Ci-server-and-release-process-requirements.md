@@ -2,21 +2,18 @@
 
 The CI server should be invoked based on pushes to different git branches. The branch we push to indicates our intent:
 
-* development - This is our first pass run of CI. Just build all the targets. This is the branch for bringing in big features.
-* hotfix - This is the branch for minor changes and bug fixes.
+* develop - This is our first pass run of CI. Just build all the targets. This is the branch for bringing in big features.
 * staging - This is the pre-release branch. In addition to running everything that master does it also runs tests, generates documentation and builds the binary SDK.
 * publish - Pushing to this branch starts the full release process, which does everything staging does but, if everything succeeds, also publishes the binary SDK and online documentation, merges to the stable and hotfix branches and creates a tag in each indicating the major/minor release.
 * stable - This is just a branch to hold a 'clean' history of releases. Doesn't trigger any CI.
 
 ### Development Process
 
-Developers can push to either development or hotfix to kick off the baseline CI. The intent is for hotfix to be minor changes and bugfixes and for development to be major changes and features.
+Developers should push their changes to 'develop' to kick off the baseline CI.
 
-We don't really care if github or gitflow is being used as long as everything winds up in development at the end of the day.
+The community will submit hotfixes to 'develop' via pull request. We'll expect these to be in a state that can be automatically merged in.
 
-The community will submit hotfixes to master via pull request, which someone internally will merge in then bring over to hotfix. If someone submits a larger change or feature to master, we'll ask them to re-submit directly to development, in which case the author of the submission must fix any conflicts so that the pull request can be one-click accepted.
-
-When we're ready to do a release, we'll do a pull request from development or hotfix into staging. If we're happy with the result, we'll then push to publish.
+When we're ready to do a release, we'll do a pull request from development into staging. If we're happy with the result, we'll then push to publish.
 
 Any developer with push access to the repository may prepare a release.
 
@@ -63,13 +60,9 @@ Ideally the example IDE projects and source that gets shipped with the binary SD
 
 ### SDK Documentation
 
-The Lua SDK documentation is currently generated via a multi-pass process that involves doxygen, perl and a custom parser written using Moai's built-in parser. For each source file doxygen is first used to produce a default html output. This is then transformed, first by perl and then by the Moai parser to format the html based on Moai/Lua specific keywords.
+There is a new Lua script to parse and build the Lua binding docs. This will be added to the util folder and live there moving forward.
 
-The current process works, but isn't ideal. First, doxygen has no easy way to differentiate between a Lua SDK documentation comment and a C++ API documentation comment. This means that, for now, there is no C++ API documentation. The process is also complicated and frail in that it is very version-dependent on doxygen and the two additional parsers.
-
-Ideally, there will be just one (non-perl) parser that handles the transform from doxygen html to Lua SDK html.
-
-We should also look at ways to isolate the Lua SDK documentation in a way that also allows traditional doxygen comments for the C++ API.
+We should look at ways to isolate the Lua SDK documentation in a way that also allows traditional doxygen comments for the C++ API.
 
 ### Binary SDK Release Verification
 
