@@ -1,5 +1,20 @@
 ##Changes from 1.5 to 1.7
 
+### Major refactors/improvements
+
+* Font/glyph caching
+* new drawing pipeline 
+* SDF support
+* Async image loading
+* Keycodes
+* removed Chipmunk
+* underlay tables
+* LOD
+* `MOAIPinTransform`
+* MOAIProp -> MOAIGraphicsProp
+
+
+
 ### Lua API Changes
 
 __MOAIAction__
@@ -139,4 +154,87 @@ __MOAIHttpTaskBase__
 * added `MOAIHttpTaskBase.setSSLOptions`
 
 __MOAIImage__
+* added `MOAIImage.COLOR_FMT_A_1`,`MOAIImage.COLOR_FMT_A_4`, `MOAIImage.COLOR_FMT_LA_8`
+* added `MOAIImage.average`,`MOAIImage.blur`
+* renamed `MOAIImage.convertColors` to `MOAIImage.convert`
+* replaced `MOAIImage.convertToGrayScale` to `MOAIImage.desaturate`
+* added `srcFactor`,`dstFactor`,`equation` to copyRect for alpha blending
+* added `MOAIImage.fillEllipse`
+* added `MOAIImage.gammaCorrection`
+* added `MOAIImage.generateOutlineFromSDF`
+* added `MOAIImage.generateSDF`
+* added `MOAIImage.generateSDFAA`
+* added `MOAIImage.generateSDFDeadReckoning`
+* added `MOAIImage.loadAsync`
+* added `MOAIImage.mix` - Transforms each color by a 4x4 matrix.
+* added `MOAIImage.simpleThreshold` - This is a 'naive' threshold implementation that forces image color channels to 0 or 1 based on a per-channel threshold value.
+* replaced `MOAIImage.writePNG` with generic `MOAIImage.write` that takes a format parameter
+
+__MOAIImageTexture__
+* renamed `MOAIImageTexture.invalidate` to `MOAIImageTexture.updateRegion`
+
+__MOAIIndexBuffer__
+* added `MOAIIndexBuffer.copyFromStream`
+* added `MOAIIndexBuffer.countElements`
+* added `MOAIIndexBuffer.printIndicies`
+* added `MOAIIndexBuffer.setIndexSize`
+
+__MOAIInputDevice__
+* added `MOAIInputDevice.getHardwareInfo` gets any hardware metadata string specified by host
+
+__MOAIKeyCode__
+* added `MOAIKeyCode` constants that define keys in a code readable way eg `MOAIKeyCode.LEFT` and `MOAIKeyCode.RIGHT`
+
+__MOAIKeyboardSensor__
+* changed `MOAIKeyboardSensor.keyUp`,`MOAIKeyboardSensor.keyIsUp`, `MOAIKeyboardSensor.keyDown`, `MOAIKeyboardSensor.keyIsDown` to take a string or ... of MOAIKeyCodes
+* renamed `MOAIKeyboardSensor.setCallback` to `MOAIKeyboardSensor.setKeyCallback`
+* added `MOAIKeyboardSensor.setCharCallback`
+* added `MOAIKeyboardSensor.setEditCallback`
+
+__MOAILayer__
+* added `MOAILayer.wndToWorldRay` Project a point from window space into world space and return vector suitable for 3d picking
+* added `sortInViewSpace` optional parameter to `MOAILayer.setSortMode`
+* added `MOAILayer.getCamera`
+* added `MOAILayer.getViewport`
+* added `MOAILayer.getFitting3d`
+* replaced `MOAILayer.setBox2DWorld` with `MOAILayer.setUnderlayTable`
+
+__MOAILogMgr__
+* added `MOAILogMgr.LOG_DEBUG`
+* added `MOAILogMgr.log` that takes a level and a message
+* added `MOAILogMgr.log` that takes a level, a token, and a message
+
+__MOAIParticleEmitter__
+* added `MOAIParticleEmitter.setState` - sets initial state index for new particles
+
+__MOAIParticleScript__
+* added `MOAIParticleScript.randInt` - loads a random integer from a range
+* renamed `MOAIParticleScript.setReg` to `MOAIParticleScript.setLiveReg`
+
+__MOAIPartcileSystem__
+* added optional `state` parameter to `MOAIPartcileSystem.pushPartcile`
+
+__MOAIPartition__
+* added `interfaceMask` and `queryMask` as optional parameters to the end​ of `propForRay` , `propList`, `propListForPoint`, `propListForRay`,`propListForRect`
+* changed `propForPoint` to have `interfaceMask` and `queryMask` as first optional parameters
+
+__MOAIPinTransform__
+* added `MOAIPinTransform` - 2D transform for connecting transforms across layers. Useful for
+			HUD overlay items and map pins.
+      
+__MOAIProp__
+* most functionality was pushed up to `MOAIGraphicsProp`
+
+__MOAISerializer__
+* replaced `MOAISerializer.exportToFile` with `MOAISerializer.serializeToFile`
+* replaced `MOAISerializer.exportToString` with `MOAISerializer.serializeToString`
+
+__MOAIShader__
+* replaced with `MOAIShaderProgram`
+
+__MOAIShaderMgr__
+* added `DECK2D_SNAPPING_SHADER`, `FONT_SNAPPING_SHADER`, `FONT_EFFECTS_SHADER`, `LINE_SHADER_3D`
+* renamed `MOAIShaderMgr.getShader` to `MOAIShaderMgr.getProgram`
+
+__MOAISim__
 ...
