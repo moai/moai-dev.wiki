@@ -117,6 +117,7 @@ __MOAIGeometryWriter__
 
 __MOAIGfxDevice__
 * removed `MOAIGfxDevice.isProgrammable`
+* removed `MOAIGfxDevice.setPointSize`
 * added `MOAIGfxDevice.getMaxTextureSize`
 
 __MOAIGfxQuadDeck2D__
