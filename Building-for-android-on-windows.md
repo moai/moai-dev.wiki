@@ -21,3 +21,10 @@ then from moai-dev folder
 ```
 
 NB A contributor has a tool called moaicli http://halfnelson.github.io/moaicli/ which can do all this for you (including checking out this sdk)
+
+### Update Jan.20.2018
+Simply download this entire repo into the root of the partition you are working on.
+
+It is important that you download it into the root as its configured that way, but it don't have to be necessarily your main partition.
+
+Note : since many of the  relating folders like curl,etc inside the 3rdparty folder are linked to other github repos, the working way i found out to download all at once is to clone this repo through the [Github Desktop Client](https://desktop.github.com/) .
