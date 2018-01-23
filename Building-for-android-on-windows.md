@@ -9,7 +9,7 @@ It is important that you download it into the root as its configured that way, b
 
 Note : since many of the  relating folders like curl,etc inside the 3rdparty folder are linked to other github repos, the working way i found out to download all at once is to clone this repo through the [Github Desktop Client](https://desktop.github.com/) .
 
-### Archive
+### Archived Guide
 Ensure you have cygwin installed with "cpio" module
 
 Ensure you have CMake 2.8.11+ installed (use the windows binary!)
