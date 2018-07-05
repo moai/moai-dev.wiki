@@ -198,7 +198,7 @@ The CMakeLists files for moai are laid out in a folder structure that loosely fo
 
 #### Go Forth and CMake Things
 
-This was only a breif introduction, but should be enough to give you a general idea of how it all fits together and allow you to read and get the gist of the `CMakeLists.txt` files in the moai `cmake` folder. 
+This was only a brief introduction, but should be enough to give you a general idea of how it all fits together and allow you to read and get the gist of the `CMakeLists.txt` files in the moai `cmake` folder. 
 
 There is plenty in there to copy and paste from so when in doubt, find a similar library or use case and copy that.
 
